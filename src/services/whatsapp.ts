@@ -12,7 +12,7 @@ export const client = new Client({
 
 client.on("qr", (qr: string) => {
   console.log("Escanea el QR:");
-  qrcode.generate(qr, { small: true });
+  console.log(`https://api.qrserver.com/v1/create-qr-code/?data=${qr}`);
 });
 
 client.on("ready", () => {
